@@ -9,7 +9,7 @@
     "validate": "npm run lint"
   },
   "devDependencies": {
-    "eslint": "^8.57.0"
+    "eslint": "^10.15.0"
   },
   "keywords": [
     "chrome-extension",
